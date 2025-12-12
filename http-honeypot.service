@@ -1,0 +1,13 @@
+[Unit]
+Description=Mini-TPOT HTTP Dashboard
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/root/mini-tpot-upgraded
+ExecStart=/usr/bin/python3 /root/mini-tpot-upgraded/honeypots/http-honeypot.py
+Restart=always
+User=root
+
+[Install]
+WantedBy=multi-user.target

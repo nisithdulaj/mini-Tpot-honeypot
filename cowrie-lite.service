@@ -1,0 +1,13 @@
+[Unit]
+Description=Mini-TPOT Cowrie-Lite
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/root/mini-tpot-upgraded
+ExecStart=/usr/bin/python3 /root/mini-tpot-upgraded/honeypots/cowrie-lite.py
+Restart=always
+User=root
+
+[Install]
+WantedBy=multi-user.target

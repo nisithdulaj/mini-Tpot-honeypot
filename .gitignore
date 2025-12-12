@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+logs/*.log
+logs/*.json
+logs/blocked.json
+*.sqlite3
